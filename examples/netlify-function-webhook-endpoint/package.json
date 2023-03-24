@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "netlify dev"
+    "dev": "node init && netlify dev"
   },
   "dependencies": {
     "cloudinary": "^1.30.0"
